@@ -29,12 +29,12 @@ git clone https://github.com/se7en-e11even/eleven-logistics.git
 <br>
 
 ## 📜 S.A (Staring Assignments)
-### [API 명세서](문서 주소)
-### [테이블 명세서]()
-### [ERD]()
-### [인프라 설계서]()
+### [API 명세서](https://github.com/se7en-e11even/eleven-logistics/wiki/API-명세서)
+### [테이블 명세서](https://github.com/se7en-e11even/eleven-logistics/wiki/테이블-명세서)
+### [ERD 명세서](https://github.com/se7en-e11even/eleven-logistics/wiki/ERD-명세서)
+### [인프라 설계서](https://github.com/se7en-e11even/eleven-logistics/wiki/인프라-설계서)
 
 <br>
 
-## 🛠️ [Git Convention]()
+## 🛠️ [Git Convention](https://github.com/se7en-e11even/eleven-logistics/wiki/Git-Convention)
 <br>
