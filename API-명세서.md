@@ -21,29 +21,31 @@
 ### DELIVERY
 | 기능 | Method | URL |
 | --- | --- | --- |
-| 배송 생성	| POST	| /api/delivery |
-| 배송 조회	| GET	| /api/delivery/{delivery_id} |
-| 배송 수정	| PATCH	| /api/delivery/{delivery_id} |
-| 배송 삭제	| DELETE	| /api/delivery/{delivery_id} |
-| 배송 검색	| GET	| /api/delivery |
+| 배송 생성	| POST	| /api/deliveries |
+| 배송 조회	| GET	| /api/deliveries/{deliveryId} |
+| 배송 수정	| PATCH	| /api/deliveries/{deliveryId} |
+| 배송 삭제	| DELETE	| /api/deliveries/{deliveryId} |
+| 배송 검색	| GET	| /api/deliveries/search |
+| 배송 상태 변경 	| PATCH	| /api/deliveries/{deliveryId}/status |
 
 ### DELIVERY_ROUTE
 | 기능 | Method | URL |
 | --- | --- | --- |
-| 배송 경로 생성	| POST	| /api/delivery/{delivery_id}/routes |
-| 배송 경로 조회	| GET	| /api/delivery/{delivery_id}/routes/{route_id} |
-| 배송 경로 수정	| PATCH	| /api/delivery/{delivery_id}/routes/{route_id} |
-| 배송 경로 삭제	| DELETE	| /api/delivery/{delivery_id}/routes/{route_id} |
-| 배송 경로 검색	| GET	| /api/delivery/{delivery_id}/routes |
+| 배송 경로 생성	| POST	| /api/deliveries/{deliveryId}/routes |
+| 배송 경로 조회	| GET	| /api/deliveries/{deliveryId}/routes/{routeId} |
+| 배송 경로 수정	| PATCH	| /api/deliveries/{deliveryId}/routes/{routeId} |
+| 배송 경로 삭제	| DELETE	| /api/deliveries/{deliveryId}/routes/{routeId} |
+| 배송 경로 검색	| GET	| /api/deliveries/{deliveryId}/routes/search |
+| 배송 경로 상태 변경	| PATCH	| /api/deliveries/{deliveryId}/routes/{routeId}/status |
 
 ### DELIVERY_PERSON
 | 기능 | Method | URL |
 | --- | --- | --- |
-| 배송 담당자 생성	| POST	| /api/delivery/{delivery_id}/persons |
-| 배송 담당자 조회	| GET	| /api/delivery/{delivery_id}/persons/{person_id} |
-| 배송 담당자 수정	| PATCH	| /api/delivery/{delivery_id}/persons/{person_id} |
-| 배송 담당자 삭제	| DELETE	| /api/delivery/{delivery_id}/persons/{person_id} |
-| 배송 담당자 검색	| GET	| /api/delivery/{delivery_id}/persons |
+| 배송 담당자 생성	| POST	| /api/deliveries/{deliveryId}/persons |
+| 배송 담당자 조회	| GET	| /api/deliveries/{deliveryId}/persons/{personId} |
+| 배송 담당자 수정	| PATCH	| /api/delivery/{deliveryId}/persons/{personId} |
+| 배송 담당자 삭제	| DELETE	| /api/delivery/{deliveryId}/persons/{personId} |
+| 배송 담당자 검색	| GET	| /api/delivery/{deliveryId}/persons |
 
 ### HUB
 | 기능 | Method | URL |
@@ -57,19 +59,19 @@
 ### HUB_ROUTE
 | 기능 | Method | URL |
 | --- | --- | --- |
-| 허브 경로 추가	| POST	| /api/hub/routes |
-| 허브 경로 단건 조회	| GET	| /api/hub/routes/{route_id} |
-| 허브 경로 수정	| PUT	| api/hub/routes/{route_id} |
-| 허브 경로 삭제	| DELETE	| /api/hub/routes/{route_id} |
-| 허브 경로 전체 조회	| GET	| /api/hub/routes |
+| 허브 경로 추가	| POST	| /api/hub-routes |
+| 허브 경로 단건 조회	| GET	| /api/hub-routes/{routeId} |
+| 허브 경로 수정	| PUT	| api/hub-routes/{routeId} |
+| 허브 경로 삭제	| DELETE	| /api/hub-routes/{routeId} |
+| 허브 경로 전체 조회	| GET	| /api/hub-routes |
 
 ### COMPANY
 | 기능 | Method | URL |
 | --- | --- | --- |
 | 업체 생성	| POST	| /api/company |
-| 업체 조회	| GET	| /api/company/{company_id} |
-| 업체 수정	| PUT	| /api/company/{company_id} |
-| 업체 삭제	| DELETE	| /api/company/{company_id} |
+| 업체 조회	| GET	| /api/company/{companyId} |
+| 업체 수정	| PUT	| /api/company/{companyId} |
+| 업체 삭제	| DELETE	| /api/company/{companyId} |
 | 업체 검색	| GET	| /api/company |
 
 ### PRODUCT
