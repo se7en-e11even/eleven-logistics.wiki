@@ -13,9 +13,9 @@
 | 기능 | Method | URL |
 | --- | --- | --- |
 | 슬랙 메시지 생성	| POST	| /api/slack |
-| 슬랙 메시지 조회	| GET	| /api/slack/{slack_id} |
-| 슬랙 메시지 수정	| PUT	| /api/slack/{slack_id} |
-| 슬랙 메시지 삭제	| DELETE	| /api/slack/{slack_id} |
+| 슬랙 메시지 조회	| GET	| /api/slack/{slackId} |
+| 슬랙 메시지 수정	| PUT	| /api/slack/{slackId} |
+| 슬랙 메시지 삭제	| DELETE	| /api/slack/{slackId} |
 | 슬랙 메시지 검색	| GET	| /api/slack |
 
 ### DELIVERY
@@ -51,9 +51,10 @@
 | 기능 | Method | URL |
 | --- | --- | --- |
 | 허브 생성	| POST	| /api/hub |
-| 허브 조회	| GET	| /api/hub/{hub_id} |
-| 허브 수정	| PUT	| /api/hub/{hub_id} |
-| 허브 삭제	| DELETE	| /api/hub/{hub_id} |
+| 허브 조회	| GET	| /api/hub/{hubId}|
+| 허브 수정	| PUT	| /api/hub/{hubId} |
+| 허브 삭제	| DELETE	| /api/hub/{hubId} |
+| 허브 검색	| GET	| /api/hub/{hubId}/company |
 | 허브 검색	| GET	| /api/hub |
 
 ### HUB_ROUTE
