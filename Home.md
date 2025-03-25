@@ -15,16 +15,66 @@ Welcome to the eleven-logistics wiki!
 <br>
 
 ## 💡 시작 가이드
-### 1. git clone 하기
+
+#### - GoogleAI(Gemini) token, Slack token, Naver OpenAPI secret key 발급이 필요합니다.
+#### 1. docker를 설치합니다.
+#### 2. 아래의 명령어로 git clone을 진행합니다.
+#### 3. 해당 프로젝트의 루트 폴더로 이동합니다.
 ```shell
 git clone https://github.com/se7en-e11even/eleven-logistics.git
 ```
 
-### 2. 
-- 
+#### 4. docker-compose.yml 파일을 알맞은 위치에 작성합니다.
+- .docker-compose.yml
+```
+version: "3.8"
+services:
 
-### 3. 
-- 
+  db:
+    image: "postgres:16.3"
+    container_name: "postgres"
+    ports:
+      - 5432:5432
+    environment:
+      - POSTGRES_USER=eleven-logistics
+      - POSTGRES_PASSWORD=1234
+      - POSTGRES_DB=eleven-logistics
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d
+
+  rabbitmq:
+    image: rabbitmq:management
+    container_name: "rabbitmq"
+    ports:
+      - "15672:15672"
+
+  redis:
+    image: redis/redis-stack
+    container_name: "redis"
+    ports:
+      - "8001:8001"
+      - "6379:6379"
+
+  zipkin:
+    image: openzipkin/zipkin
+    container_name: "zipkin"
+    ports:
+      - "9411:9411"
+
+volumes:
+  postgres_data:
+```
+#### 5. 아래의 명령어를 실행합니다.
+```shell
+docker-compose up -d
+```
+
+#### 6. key와 token설정을 마친 뒤, 다음의 순서대로 애플리케이션을 실행합니다.
+- eureka service 실행
+- gateway service 실행
+- auth service 실행
+- delivery, hub, hub-route, order, product, slack 실행
 
 <br>
 
